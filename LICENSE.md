@@ -1,4 +1,4 @@
-# 
+# rare Plugin for JetBrains Rider for PC | JetBrains Rider for Windows - code-completion and terminal-integration offers the most advanced JetBrains Rider for PC | JetBrains Rider
 
 
 
